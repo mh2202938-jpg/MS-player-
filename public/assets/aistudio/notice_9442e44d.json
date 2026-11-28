@@ -1,0 +1,9 @@
+{
+  "noticeId": "notice_001",
+  "enabled": true,
+  "title": "Welcome to MS Player",
+  "message": "MS Player-এর পক্ষ থেকে সবাইকে স্বাগতম!",
+  "type": "announcement",
+  "publishedAt": "2026-11-27",
+  "buttonText": "OK"
+}
